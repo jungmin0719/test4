@@ -1,0 +1,6 @@
+{
+  "name": "자기소개 페이지",
+  "description": "사용자의 이야기와 기술, 프로젝트를 세련되게 담아낼 수 있는 커스터마이징 가능한 프리미엄 자기소개 및 포트폴리오 빌더입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
